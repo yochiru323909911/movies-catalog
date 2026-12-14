@@ -1,0 +1,10 @@
+.nav-element {
+  text-decoration: none;
+  color: black;
+  padding: 10px;
+}
+
+.active {
+  color: red;
+  font-weight: bold;
+}
